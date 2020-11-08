@@ -7,5 +7,5 @@ This is an **incomplete** list of possible errors and ideas on how to fix them:
 * `clientId does not match!` in log during login process
     * Client ID defined in config and in Google Actions Console do not match.
     * Client ID or client key contains special characters (spaces, plus signs etc.) that can't get correctly decoded by the service. Use alphanumeric ID and key only (upper and lower case, numbers).
-* Auth:loadAuth(): err: Error: ENOENT: no such file or directory, open '/data/google-somefilename.json'
+* `Auth:loadAuth(): err: Error: ENOENT: no such file or directory, open '/data/google-somefilename.json'`
     * Auth storage can't be read or written. Check file permissions and owner.
