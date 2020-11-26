@@ -8,7 +8,8 @@ This is an **incomplete** list of possible errors and ideas on how to fix them:
 <br>
 
 **HttpActions:requestSync(): error; {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}`**
-- Account not linked or link became invalid. Unlink and relink your account in Google Home app.
+- Wait. Sometimes this error fixes itself after a few minutes.
+- If waiting does not help, unlink and relink your account in Google Home app.
 
 <br>
 
