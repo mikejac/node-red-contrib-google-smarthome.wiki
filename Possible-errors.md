@@ -15,6 +15,7 @@ This is an **incomplete** list of possible errors and ideas on how to fix them:
 
 **clientId does not match!**
 - Client ID defined in config and in Google Actions Console do not match.
+- Client ID and secret with special characters (spaces, plus signs, etc.) can lead to problems. Try with alphanumeric (a-z, A-Z, 0-9) ID an secret.
 
 <br>
 
