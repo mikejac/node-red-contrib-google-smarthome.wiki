@@ -32,3 +32,8 @@ This is an **incomplete** list of possible errors and ideas on how to fix them:
 
 **HttpActions:requestSync(): error; {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}**
 - Reasons for this error are currently unknown [Help wanted].
+
+<br>
+
+**Login page in the Google Home app is empty**
+- Check if the URLs in Google Actions Console are correct. Auth URL is https://example.com:3001/oauth, Token URL is https://example.com:3001/token, Fullfillment URL is https://example.com:3001/smarthome (if path setting in config is empty). Especially check for http**s**:// protocol and correct port. There must not be any additional slashes in the middle or at the end of the URLs.
