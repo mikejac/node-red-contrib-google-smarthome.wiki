@@ -24,7 +24,7 @@ This is an **incomplete** list of possible errors and ideas on how to fix them:
 
 <br>
 
-**HttpActions:reportState(): error; {"error":{"code":400,"message":"Request contains an invalid argument.","status":"INVALID_ARGUMENT"}}**
+**"INVALID_ARGUMENT" or "Request contains an invalid argument"**
 - Happens when this module reports an invalid state value to Google. For example an out-of-range value (window opened to 120% where only 0-100% allowed) or an invalid field name.
 - Usually not your fault. Please create an issue on GitHub. Include the error message from Node-Red's debug panel, either as JSON or as screenshot with all branches expanded (so that we see the complete "data" object included in the message).
 
