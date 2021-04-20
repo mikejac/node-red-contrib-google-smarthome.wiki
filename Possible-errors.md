@@ -37,3 +37,8 @@ This is an **incomplete** list of possible errors and ideas on how to fix them:
 
 **Login page in the Google Home app is empty**
 - Check if the URLs in Google Actions Console are correct. Auth URL is https://example.com:3001/oauth, Token URL is https://example.com:3001/token, Fullfillment URL is https://example.com:3001/smarthome (if path setting in config is empty). Especially check for http**s**:// protocol and correct port. There must not be any additional slashes in the middle or at the end of the URLs.
+
+<br>
+
+**Error "Missing SmartHome" on a device node in Node-Red's editor**
+- On the device node you selected a configuration which does not have an associated management node. Create a management node with this configuration.
