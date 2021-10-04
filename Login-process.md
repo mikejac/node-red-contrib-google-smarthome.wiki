@@ -17,11 +17,11 @@ Logs are taken with username/password authentication. Step 2 differs if you use 
 2021-09-10T05:36:51.961381883Z HttpAuth:httpAuthRegister(POST /oauth): email andreas@schusterandreas.de valid: true
 2021-09-10T05:36:51.963063642Z HttpAuth:handleUserAuth(): login successful
 2021-09-10T05:36:51.970128227Z HttpAuth:handleUserAuth(): authCode successful; authCode = 2XxaWTVBMfze87Uz2HkuG3KYYgsoVxPtnfd5Yv112ZDg
+2021-09-10T05:36:52.001914461Z POST /oauth 302 929.289 ms - 1804
 ```
 
-**Step 3: Google calls our service to exchange the auth code into an access token.*
+**Step 3: Google calls our service to exchange the auth code into an access token.**
 ```
-2021-09-10T05:36:52.001914461Z POST /oauth 302 929.289 ms - 1804
 2021-09-10T05:36:53.845580884Z HttpAuth:httpAuthRegister(/token): query = {}
 2021-09-10T05:36:53.845986819Z HttpAuth:httpAuthRegister(/token): body = {"grant_type":"authorization_code","code":"XXXXX","redirect_uri":"XXXXX","client_secret":"XXXXX"}
 2021-09-10T05:36:53.847938315Z Auth:exchangeAuthCode(): user = XXXXX
