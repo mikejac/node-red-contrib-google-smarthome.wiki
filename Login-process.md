@@ -1,4 +1,4 @@
-These are the usual log messages during account linking process as of version 0.1.7.
+These are the usual log messages during account linking process as of version 0.4.2..
 So in case of problems you can compare where it fails.
 
 Logs are taken with username/password authentication. Step 2 differs if you use Google login.
