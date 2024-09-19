@@ -48,3 +48,19 @@ This is an **incomplete** list of possible errors and ideas on how to fix them:
 
 **Error "Missing SmartHome" on a device node in Node-Red's editor**
 - The device has an invalid config selected. Check that all devices nodes and the management node have the same configuration selected.
+
+<br>
+
+**Log message: "skipped requested sync, account is not linked. (Re-)link your account in the app"**
+
+This can happen if you move the smarthome node to a Node-RED system on a different host.  Your devices will no longer appear in your Google Home app anymore.
+
+Repeat the steps from the [setup account linking](https://github.com/mikejac/node-red-contrib-google-smarthome/blob/master/docs/setup_instructions.md#setup-account-linking) tutorial.
+
+Follow the next steps from the tutorial.  If everything goes well, you will see a list of your devices:
+
+![image](https://github.com/user-attachments/assets/b5f3363e-bf2c-4053-980a-aef8149a27f5)
+
+After pressing *"Done"*, your devices should reappear in the Google Home app.
+
+
