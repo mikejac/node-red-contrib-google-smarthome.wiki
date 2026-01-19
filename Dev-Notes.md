@@ -1,4 +1,8 @@
-# Login process
+# Program flows
+
+These are the program flow for several actions. Not automatically updated, can be out of date.
+
+## Login process
 
 - User chooses to link in the app
 - The app opens https://example.com:3001/oauth?response_type=code&client_id=CLIENT_ID&redirect_uri=https://oauth-redirect.googleusercontent.com/r/PROJECT-NAME&state=STATE with a GET request in the browser
